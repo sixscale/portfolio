@@ -4,6 +4,13 @@
   const all = (selector, root = document) => [...root.querySelectorAll(selector)];
   const narrow = matchMedia('(max-width:760px)');
   const reduced = matchMedia('(prefers-reduced-motion:reduce)');
+  // The standalone demos do not participate in portfolio page transitions.
+  window.addEventListener('pageswap', event => {
+    const target = event.activation?.entry?.url;
+    if (event.viewTransition && target && new URL(target).pathname.includes('/cases/')) {
+      event.viewTransition.skipTransition();
+    }
+  });
   const menu = one('.menu');
   const navigation = one('#primary');
   function setMenu(expand) {
