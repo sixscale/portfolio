@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Консультант студии подкастов — Разработка чат-ботов · Никита Рябов</title>
+  <meta name="description" content="Выбрать услуги в диалоге, проверить расчёт и скачать бриф на выпуск подкаста.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Консультант студии подкастов — Разработка чат-ботов · Никита Рябов">
+  <meta property="og:description" content="Выбрать услуги в диалоге, проверить расчёт и скачать бриф на выпуск подкаста.">
+  <meta property="og:image" content="../../assets/views/12.webp">
+  <link rel="icon" type="image/svg+xml" href="../../assets/mark.svg">
+  <link rel="preload" as="font" href="../../assets/fonts/manrope-bold.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top" class="case-page">
+<a class="skip" href="#main">К содержанию</a>
+<header class="wrap mast">
+  <a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="primary" hidden>Меню <svg class="icon i-menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg></button>
+  <nav id="primary" aria-label="Основное меню">
+    <a href="../../index.html#work">Работы</a>
+    <a href="../../index.html#catalog">Направления</a>
+    <a href="../../index.html#about">Обо мне</a>
+  </nav>
+  <a class="pill dark contact" href="../../index.html?case=12#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+</header>
+<main id="main" class="wrap story" style="--paint:#eacbdf">
+  <a class="return textlink" href="../../index.html#catalog"><svg class="icon i-back" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H3m8-8-8 8 8 8"/></svg>Ко всем работам</a>
+  <article>
+    <div class="story-top">
+      <div>
+        <p class="eyebrow"><span class="number">12</span>Разработка чат-ботов</p>
+        <h1>Консультант студии подкастов</h1>
+        <p class="project-name"><strong>Такт</strong><span>Демонстрационный проект</span></p>
+      </div>
+      <div class="summary">
+        <p class="lead">Выбрать услуги в диалоге, проверить расчёт и скачать бриф на выпуск подкаста.</p>
+        <a class="pill dark" href="../../cases/12-chatbot/index.html#demo">Открыть демо <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
+    </div>
+    <figure class="evidence-figure">
+      <a class="plate plate12" href="../../cases/12-chatbot/index.html#demo" aria-label="Открыть демо · Такт"><img width="1280" height="820" src="../../assets/views/12.webp" alt="Первый вопрос «Такта» и черновик сметы до выбора услуги."></a>
+      <figcaption>Первый вопрос «Такта» и черновик сметы до выбора услуги.</figcaption>
+    </figure>
+    <section class="pair narrative" data-reveal>
+      <div><h2>Проблема</h2><p>Одному автору нужно только смонтировать запись, другому — арендовать студию на трёх человек. Длинная общая анкета заставляет обоих отвечать на лишние вопросы.</p></div>
+      <div><h2>Решение</h2><p>Я спроектировал диалог с отдельными ветками для записи, монтажа и полного выпуска. Бот показывает расчёт по строкам и оставляет нестандартные запросы для ручной оценки.</p></div>
+    </section>
+    <section class="steps" data-reveal>
+      <h2>Как работает</h2>
+      <ol><li>Выберите нужную услугу. От выбора зависит следующий вопрос.</li><li>Уточните длительность, число участников или срок монтажа. Вернитесь на шаг назад, если ответ изменился.</li><li>Проверьте состав сметы и скачайте текстовый бриф.</li></ol>
+    </section>
+    <div class="pair result" data-reveal>
+      <section><h2>Результат</h2><p>Два блока по 15 минут стоят 3 000 ₽ по условному тарифу. За срочность добавится 750 ₽. В TXT останутся выбранные параметры и итоговая сумма.</p></section>
+      <section class="attempt"><h2>Что попробовать</h2><ul><li>Выберите монтаж записи на 30 минут и срочный срок.</li><li>Вернитесь к сроку и сравните расчёт с обычным монтажом.</li></ul>
+        <a class="pill dark" href="../../cases/12-chatbot/index.html#demo">Открыть демо <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></section>
+    </div>
+    <section class="pair limits">
+      <div><h2>Технологии</h2><p>JavaScript · Ветвление диалога · localStorage · TXT</p></div>
+      <div><h2>Границы проекта</h2><p>Сценарий работает по заданным правилам без языковой модели. Данные остаются в браузере. Отправки в студию и реального бронирования нет.</p></div>
+    </section>
+  </article>
+  <aside class="similar">
+    <h2>Близкие задачи</h2>
+    <div><a href="../07-ai/index.html"><span class="kind">Разработка ИИ</span><b>Помощник по регламентам</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="../13-telegram/index.html"><span class="kind">Разработка ботов Telegram</span><b>Запись на диагностику</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+  </aside>
+  <div class="invitation"><h2>Есть похожая задача?</h2>
+    <a class="pill hot" href="../../index.html?case=12#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </div>
+</main>
+<footer class="wrap foot"><a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a><a href="../../index.html#catalog">Все работы</a><a href="#top">Наверх <svg class="icon i-up" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V3m-8 8 8-8 8 8"/></svg></a></footer>
+</body>
+</html>

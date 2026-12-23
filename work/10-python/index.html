@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Карточки заказов из Excel — Разработка на Python · Никита Рябов</title>
+  <meta name="description" content="Перенести заказы в документы Word и получить список строк, которые нужно исправить.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Карточки заказов из Excel — Разработка на Python · Никита Рябов">
+  <meta property="og:description" content="Перенести заказы в документы Word и получить список строк, которые нужно исправить.">
+  <meta property="og:image" content="../../assets/views/10.webp">
+  <link rel="icon" type="image/svg+xml" href="../../assets/mark.svg">
+  <link rel="preload" as="font" href="../../assets/fonts/manrope-bold.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top" class="case-page">
+<a class="skip" href="#main">К содержанию</a>
+<header class="wrap mast">
+  <a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="primary" hidden>Меню <svg class="icon i-menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg></button>
+  <nav id="primary" aria-label="Основное меню">
+    <a href="../../index.html#work">Работы</a>
+    <a href="../../index.html#catalog">Направления</a>
+    <a href="../../index.html#about">Обо мне</a>
+  </nav>
+  <a class="pill dark contact" href="../../index.html?case=10#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+</header>
+<main id="main" class="wrap story" style="--paint:#f4d4bc">
+  <a class="return textlink" href="../../index.html#catalog"><svg class="icon i-back" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H3m8-8-8 8 8 8"/></svg>Ко всем работам</a>
+  <article>
+    <div class="story-top">
+      <div>
+        <p class="eyebrow"><span class="number">10</span>Разработка на Python</p>
+        <h1>Карточки заказов из Excel</h1>
+        <p class="project-name"><strong>Бумажный цех</strong><span>Демонстрационный проект</span></p>
+      </div>
+      <div class="summary">
+        <p class="lead">Перенести заказы в документы Word и получить список строк, которые нужно исправить.</p>
+        <a class="pill dark" href="../../cases/10-python/index.html#work">Открыть примеры <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
+    </div>
+    <figure class="evidence-figure">
+      <a class="plate plate10" href="../../cases/10-python/index.html#work" aria-label="Открыть примеры · Бумажный цех"><img width="1280" height="820" src="../../assets/views/10.webp" alt="Просмотр записи ST-001 из отчёта локального генератора и ссылка на файл Word."></a>
+      <figcaption>Просмотр записи ST-001 из отчёта локального генератора и ссылка на файл Word.</figcaption>
+    </figure>
+    <section class="pair narrative" data-reveal>
+      <div><h2>Проблема</h2><p>Мастерская ведёт заказы в одной таблице. Для каждого нужна отдельная карточка с суммой. Если пропустить ошибку в количестве, неверные цифры попадут в готовый документ.</p></div>
+      <div><h2>Решение</h2><p>Я написал генератор на Python. Он проверяет код, количество и тариф, считает сумму и создаёт DOCX только для корректных строк. У отклонённых записей сохраняется причина.</p></div>
+    </section>
+    <section class="steps" data-reveal>
+      <h2>Как работает</h2>
+      <ol><li>Генератор читает XLSX и проверяет обязательные поля и уникальность кода.</li><li>Для каждой принятой строки заполняет карточку и сохраняет новый файл Word.</li><li>В журнал обработки записывает номер строки, результат и подробности ошибки.</li></ol>
+    </section>
+    <div class="pair result" data-reveal>
+      <section><h2>Результат</h2><p>Из десяти строк получилось девять карточек. Строка 8 с кодом ST-007 не прошла проверку количества. В карточке ST-001 две позиции по 3 800 ₽ дают 7 600 ₽.</p><a href="../../cases/10-python/assets/documents.zip" class="textlink" download>9 карточек и отчёт · ZIP <svg class="icon i-save" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg></a></section>
+      <section class="attempt"><h2>Что попробовать</h2><ul><li>Нажмите «Показать ошибку» и найдите причину отказа для ST-007.</li><li>Выберите ST-001 и скачайте готовый DOCX.</li></ul>
+        <a class="pill dark" href="../../cases/10-python/index.html#work">Открыть примеры <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></section>
+    </div>
+    <section class="pair limits">
+      <div><h2>Технологии</h2><p>Python · openpyxl · python-docx · XLSX · JSON</p></div>
+      <div><h2>Границы проекта</h2><p>Это учебные карточки заказов. В браузере доступны готовые файлы и отчёт. Для обработки своей таблицы нужен отдельный запуск Python.</p></div>
+    </section>
+  </article>
+  <aside class="similar">
+    <h2>Близкие задачи</h2>
+    <div><a href="../03-parser/index.html"><span class="kind">Написание парсера</span><b>Каталог поставщика для Excel</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="../02-print-quote/index.html"><span class="kind">Вайб-кодеры</span><b>Расчёт тиража для типографии</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+  </aside>
+  <div class="invitation"><h2>Есть похожая задача?</h2>
+    <a class="pill hot" href="../../index.html?case=10#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </div>
+</main>
+<footer class="wrap foot"><a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a><a href="../../index.html#catalog">Все работы</a><a href="#top">Наверх <svg class="icon i-up" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V3m-8 8 8-8 8 8"/></svg></a></footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Экономика кофейни — Создание дашбордов · Никита Рябов</title>
+  <meta name="description" content="Сравнить две точки по выручке и валовой прибыли, затем проверить цифры по чекам.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Экономика кофейни — Создание дашбордов · Никита Рябов">
+  <meta property="og:description" content="Сравнить две точки по выручке и валовой прибыли, затем проверить цифры по чекам.">
+  <meta property="og:image" content="../../assets/views/14.webp">
+  <link rel="icon" type="image/svg+xml" href="../../assets/mark.svg">
+  <link rel="preload" as="font" href="../../assets/fonts/manrope-bold.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top" class="case-page">
+<a class="skip" href="#main">К содержанию</a>
+<header class="wrap mast">
+  <a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="primary" hidden>Меню <svg class="icon i-menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg></button>
+  <nav id="primary" aria-label="Основное меню">
+    <a href="../../index.html#work">Работы</a>
+    <a href="../../index.html#catalog">Направления</a>
+    <a href="../../index.html#about">Обо мне</a>
+  </nav>
+  <a class="pill dark contact" href="../../index.html?case=14#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+</header>
+<main id="main" class="wrap story" style="--paint:#e5c4a0">
+  <a class="return textlink" href="../../index.html#catalog"><svg class="icon i-back" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H3m8-8-8 8 8 8"/></svg>Ко всем работам</a>
+  <article>
+    <div class="story-top">
+      <div>
+        <p class="eyebrow"><span class="number">14</span>Создание дашбордов</p>
+        <h1>Экономика кофейни</h1>
+        <p class="project-name"><strong>Смена</strong><span>Демонстрационный проект</span></p>
+      </div>
+      <div class="summary">
+        <p class="lead">Сравнить две точки по выручке и валовой прибыли, затем проверить цифры по чекам.</p>
+        <a class="pill dark" href="../../cases/14-dashboard/index.html#work">Открыть демо <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
+    </div>
+    <figure class="evidence-figure">
+      <a class="plate plate14" href="../../cases/14-dashboard/index.html#work" aria-label="Открыть демо · Смена"><img width="1280" height="820" src="../../assets/views/14.webp" alt="Панель «Смена» за полный учебный месяц по обеим точкам."></a>
+      <figcaption>Панель «Смена» за полный учебный месяц по обеим точкам.</figcaption>
+    </figure>
+    <section class="pair narrative" data-reveal>
+      <div><h2>Проблема</h2><p>Руководитель видит кассу за месяц, но не знает, как продажи и себестоимость распределены между точками и какие позиции дают валовую прибыль.</p></div>
+      <div><h2>Решение</h2><p>Я связал показатели, график по дням, разбивку по меню и выгрузку с одними фильтрами. Выручка складывается из произведений цены на количество. После вычета себестоимости получается валовая прибыль.</p></div>
+    </section>
+    <section class="steps" data-reveal>
+      <h2>Как работает</h2>
+      <ol><li>Выберите период в 7, 14 или 30 дней и точку «Парк» или «Мост».</li><li>Сравните выручку, валовую прибыль и маржу — долю валовой прибыли в выручке.</li><li>Раскройте значения по дням или выгрузите чеки выбранного периода.</li></ol>
+    </section>
+    <div class="pair result" data-reveal>
+      <section><h2>Результат</h2><p>Для всех 1 090 синтетических чеков ноября 2026 года выручка составляет 296 195 ₽, себестоимость — 88 445 ₽. Разница даёт 207 750 ₽ валовой прибыли.</p><a href="../../cases/14-dashboard/assets/checks.csv" class="textlink" download>Исходные чеки · CSV <svg class="icon i-save" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg></a></section>
+      <section class="attempt"><h2>Что попробовать</h2><ul><li>Сравните обе точки за семь дней. Переключитесь на «Парк».</li><li>Скачайте CSV и проверьте, какие даты вошли в выборку.</li></ul>
+        <a class="pill dark" href="../../cases/14-dashboard/index.html#work">Открыть демо <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></section>
+    </div>
+    <section class="pair limits">
+      <div><h2>Технологии</h2><p>JavaScript · Python для подготовки данных · CSV</p></div>
+      <div><h2>Границы проекта</h2><p>Это вымышленный набор данных. Аренда, зарплаты, налоги и прочие расходы не учтены. Панель не рассчитывает чистую прибыль.</p></div>
+    </section>
+  </article>
+  <aside class="similar">
+    <h2>Близкие задачи</h2>
+    <div><a href="../03-parser/index.html"><span class="kind">Написание парсера</span><b>Каталог поставщика для Excel</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="../01-cleaning-crm/index.html"><span class="kind">Автоматизация бизнеса</span><b>CRM для клининга</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+  </aside>
+  <div class="invitation"><h2>Есть похожая задача?</h2>
+    <a class="pill hot" href="../../index.html?case=14#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </div>
+</main>
+<footer class="wrap foot"><a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a><a href="../../index.html#catalog">Все работы</a><a href="#top">Наверх <svg class="icon i-up" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V3m-8 8 8-8 8 8"/></svg></a></footer>
+</body>
+</html>

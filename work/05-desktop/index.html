@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Поиск копий в фотоархиве — Разработка десктопных приложений · Никита Рябов</title>
+  <meta name="description" content="Найти одинаковые файлы под разными именами и сохранить выбранные пути в CSV.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Поиск копий в фотоархиве — Разработка десктопных приложений · Никита Рябов">
+  <meta property="og:description" content="Найти одинаковые файлы под разными именами и сохранить выбранные пути в CSV.">
+  <meta property="og:image" content="../../assets/views/05.webp">
+  <link rel="icon" type="image/svg+xml" href="../../assets/mark.svg">
+  <link rel="preload" as="font" href="../../assets/fonts/manrope-bold.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top" class="case-page">
+<a class="skip" href="#main">К содержанию</a>
+<header class="wrap mast">
+  <a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="primary" hidden>Меню <svg class="icon i-menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg></button>
+  <nav id="primary" aria-label="Основное меню">
+    <a href="../../index.html#work">Работы</a>
+    <a href="../../index.html#catalog">Направления</a>
+    <a href="../../index.html#about">Обо мне</a>
+  </nav>
+  <a class="pill dark contact" href="../../index.html?case=05#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+</header>
+<main id="main" class="wrap story" style="--paint:#ffd7b6">
+  <a class="return textlink" href="../../index.html#catalog"><svg class="icon i-back" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H3m8-8-8 8 8 8"/></svg>Ко всем работам</a>
+  <article>
+    <div class="story-top">
+      <div>
+        <p class="eyebrow"><span class="number">05</span>Разработка десктопных приложений</p>
+        <h1>Поиск копий в фотоархиве</h1>
+        <p class="project-name"><strong>Отпечаток</strong><span>Демонстрационный проект</span></p>
+      </div>
+      <div class="summary">
+        <p class="lead">Найти одинаковые файлы под разными именами и сохранить выбранные пути в CSV.</p>
+        <a class="pill dark" href="../../cases/05-desktop/index.html#work">Открыть демо <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
+    </div>
+    <figure class="evidence-figure">
+      <a class="plate plate05" href="../../cases/05-desktop/index.html#work" aria-label="Открыть демо · Отпечаток"><img width="1280" height="820" src="../../assets/views/05.webp" alt="Веб-просмотр отчёта утилиты на семи тестовых изображениях."></a>
+      <figcaption>Веб-просмотр отчёта утилиты на семи тестовых изображениях.</figcaption>
+    </figure>
+    <section class="pair narrative" data-reveal>
+      <div><h2>Проблема</h2><p>После переноса фотографий с камер и резервных дисков один снимок может храниться в нескольких папках. Названия файлов при этом ничего не говорят о совпадении содержимого.</p></div>
+      <div><h2>Решение</h2><p>Я разработал локальную утилиту с окном выбора папки. Она сначала сравнивает размеры файлов, затем полные хеши SHA-256. Владелец сам решает, какие пути включить в отчёт.</p></div>
+    </section>
+    <section class="steps" data-reveal>
+      <h2>Как работает</h2>
+      <ol><li>Локальная утилита собирает файлы выбранной папки и группирует их по размеру.</li><li>Для кандидатов одного размера утилита сверяет содержимое по SHA-256.</li><li>В готовом отчёте отметьте пути и выгрузите список в CSV.</li></ol>
+    </section>
+    <div class="pair result" data-reveal>
+      <section><h2>Результат</h2><p>Среди семи тестовых PNG нашлись две группы точных совпадений. В одной два файла, во второй три. Изменения в фотоархив не вносятся.</p><a href="../../cases/05-desktop/assets/run.json" class="textlink" download>Отчёт сканирования · JSON <svg class="icon i-save" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg></a></section>
+      <section class="attempt"><h2>Что попробовать</h2><ul><li>Найдите группу с ridge.png и проверьте, как называется тот же файл в папке work.</li><li>Отметьте два пути и скачайте список.</li></ul>
+        <a class="pill dark" href="../../cases/05-desktop/index.html#work">Открыть демо <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></section>
+    </div>
+    <section class="pair limits">
+      <div><h2>Технологии</h2><p>Python · Tk · SHA-256 · CSV</p></div>
+      <div><h2>Границы проекта</h2><p>Страница показывает результаты сканирования синтетических пейзажей. Она не читает диск. Само приложение на Python с интерфейсом Tk запускается отдельно.</p></div>
+    </section>
+  </article>
+  <aside class="similar">
+    <h2>Близкие задачи</h2>
+    <div><a href="../03-parser/index.html"><span class="kind">Написание парсера</span><b>Каталог поставщика для Excel</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="../10-python/index.html"><span class="kind">Разработка на Python</span><b>Карточки заказов из Excel</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+  </aside>
+  <div class="invitation"><h2>Есть похожая задача?</h2>
+    <a class="pill hot" href="../../index.html?case=05#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </div>
+</main>
+<footer class="wrap foot"><a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a><a href="../../index.html#catalog">Все работы</a><a href="#top">Наверх <svg class="icon i-up" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V3m-8 8 8-8 8 8"/></svg></a></footer>
+</body>
+</html>

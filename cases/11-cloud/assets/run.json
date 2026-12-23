@@ -1,0 +1,67 @@
+{
+  "trace": [
+    {
+      "event": "evt-41",
+      "delivery": 1,
+      "tick": 0,
+      "attempt": 1,
+      "http": 503,
+      "decision": "pending",
+      "next": 1,
+      "message": "получатель занят"
+    },
+    {
+      "event": "evt-41",
+      "delivery": 1,
+      "tick": 1,
+      "attempt": 2,
+      "http": 201,
+      "decision": "done",
+      "next": null,
+      "message": "событие применено"
+    },
+    {
+      "event": "evt-41",
+      "delivery": 2,
+      "tick": 0,
+      "attempt": 1,
+      "http": 200,
+      "decision": "done",
+      "next": null,
+      "message": "повтор без нового действия"
+    },
+    {
+      "event": "evt-42",
+      "delivery": 3,
+      "tick": 0,
+      "attempt": 1,
+      "http": 503,
+      "decision": "pending",
+      "next": 1,
+      "message": "получатель занят"
+    },
+    {
+      "event": "evt-42",
+      "delivery": 3,
+      "tick": 1,
+      "attempt": 2,
+      "http": 503,
+      "decision": "pending",
+      "next": 3,
+      "message": "получатель занят"
+    },
+    {
+      "event": "evt-42",
+      "delivery": 3,
+      "tick": 3,
+      "attempt": 3,
+      "http": 503,
+      "decision": "dead",
+      "next": null,
+      "message": "получатель занят"
+    }
+  ],
+  "effects": 1,
+  "dead": 1,
+  "limit": 3
+}

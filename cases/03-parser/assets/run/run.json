@@ -1,0 +1,106 @@
+{
+  "pages": [
+    "page-1.html",
+    "page-2.html",
+    "page-3.html"
+  ],
+  "found": 14,
+  "rows": [
+    {
+      "sku": "SS-101",
+      "name": "Воронка керамическая №2",
+      "price": 1480.0,
+      "stock": "в наличии",
+      "page": "page-1.html"
+    },
+    {
+      "sku": "SS-102",
+      "name": "Сервер из стекла, 500 мл",
+      "price": 1790.5,
+      "stock": "в наличии",
+      "page": "page-1.html"
+    },
+    {
+      "sku": "SS-103",
+      "name": "Весы карманные",
+      "price": 2340.0,
+      "stock": "под заказ",
+      "page": "page-1.html"
+    },
+    {
+      "sku": "SS-104",
+      "name": "Фильтры V60, 100 шт.",
+      "price": 520.0,
+      "stock": "в наличии",
+      "page": "page-1.html"
+    },
+    {
+      "sku": "SS-105",
+      "name": "Кофейная ложка",
+      "price": 290.0,
+      "stock": "в наличии",
+      "page": "page-1.html"
+    },
+    {
+      "sku": "SS-106",
+      "name": "Чайник с узким носиком",
+      "price": 3890.0,
+      "stock": "под заказ",
+      "page": "page-2.html"
+    },
+    {
+      "sku": "SS-107",
+      "name": "Щётка для жерновов",
+      "price": 450.0,
+      "stock": "нет",
+      "page": "page-2.html"
+    },
+    {
+      "sku": "SS-108",
+      "name": "Стакан для каппинга",
+      "price": 690.0,
+      "stock": "в наличии",
+      "page": "page-2.html"
+    },
+    {
+      "sku": "SS-109",
+      "name": "Молочник, 350 мл",
+      "price": 1240.0,
+      "stock": "в наличии",
+      "page": "page-2.html"
+    },
+    {
+      "sku": "SS-110",
+      "name": "Держатель фильтров",
+      "price": 960.0,
+      "stock": "под заказ",
+      "page": "page-3.html"
+    },
+    {
+      "sku": "SS-111",
+      "name": "Дозатор для зерна",
+      "price": 790.0,
+      "stock": "в наличии",
+      "page": "page-3.html"
+    },
+    {
+      "sku": "SS-112",
+      "name": "Поднос из ясеня",
+      "price": 1320.0,
+      "stock": "в наличии",
+      "page": "page-3.html"
+    }
+  ],
+  "issues": [
+    {
+      "page": "page-2.html",
+      "sku": "SS-102",
+      "reason": "Повтор артикула"
+    },
+    {
+      "page": "page-3.html",
+      "sku": "SS-113",
+      "reason": "Нет числовой цены"
+    }
+  ]
+}

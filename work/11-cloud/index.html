@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Доставка событий без дублей — Разработка облачных сервисов · Никита Рябов</title>
+  <meta name="description" content="Проследить за доставкой webhook, увидеть повтор после сбоя и проверить защиту от дублей.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Доставка событий без дублей — Разработка облачных сервисов · Никита Рябов">
+  <meta property="og:description" content="Проследить за доставкой webhook, увидеть повтор после сбоя и проверить защиту от дублей.">
+  <meta property="og:image" content="../../assets/views/11.webp">
+  <link rel="icon" type="image/svg+xml" href="../../assets/mark.svg">
+  <link rel="preload" as="font" href="../../assets/fonts/manrope-bold.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top" class="case-page">
+<a class="skip" href="#main">К содержанию</a>
+<header class="wrap mast">
+  <a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="primary" hidden>Меню <svg class="icon i-menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg></button>
+  <nav id="primary" aria-label="Основное меню">
+    <a href="../../index.html#work">Работы</a>
+    <a href="../../index.html#catalog">Направления</a>
+    <a href="../../index.html#about">Обо мне</a>
+  </nav>
+  <a class="pill dark contact" href="../../index.html?case=11#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+</header>
+<main id="main" class="wrap story" style="--paint:#c9d2ec">
+  <a class="return textlink" href="../../index.html#catalog"><svg class="icon i-back" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H3m8-8-8 8 8 8"/></svg>Ко всем работам</a>
+  <article>
+    <div class="story-top">
+      <div>
+        <p class="eyebrow"><span class="number">11</span>Разработка облачных сервисов</p>
+        <h1>Доставка событий без дублей</h1>
+        <p class="project-name"><strong>Эстафета</strong><span>Демонстрационный проект</span></p>
+      </div>
+      <div class="summary">
+        <p class="lead">Проследить за доставкой webhook, увидеть повтор после сбоя и проверить защиту от дублей.</p>
+        <a class="pill dark" href="../../cases/11-cloud/index.html#work">Посмотреть сценарии <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
+    </div>
+    <figure class="evidence-figure">
+      <a class="plate plate11" href="../../cases/11-cloud/index.html#work" aria-label="Посмотреть сценарии · Эстафета"><img width="1280" height="820" src="../../assets/views/11.webp" alt="Интерфейс просмотра локальных запросов. Показана повторная попытка после ответа 503."></a>
+      <figcaption>Интерфейс просмотра локальных запросов. Показана повторная попытка после ответа 503.</figcaption>
+    </figure>
+    <section class="pair narrative" data-reveal>
+      <div><h2>Проблема</h2><p>Сервис отправил событие, но не дождался успешного ответа. Если повторить запрос без проверки, получатель может выполнить одну и ту же операцию дважды.</p></div>
+      <div><h2>Решение</h2><p>Я собрал локальный стенд с очередью в SQLite. У каждого события есть ключ, по которому получатель распознаёт повтор, а отправитель хранит попытки и время следующей доставки.</p></div>
+    </section>
+    <section class="steps" data-reveal>
+      <h2>Как работает</h2>
+      <ol><li>Событие попадает в очередь. Исполнитель делает HTTP-запрос локальному получателю.</li><li>После временного сбоя исполнитель ждёт один, затем два условных такта.</li><li>Повтор с тем же ключом и содержимым не дублирует действие. После трёх неудач запись уходит в отдельную очередь.</li></ol>
+    </section>
+    <div class="pair result" data-reveal>
+      <section><h2>Результат</h2><p>В журнале шесть HTTP-запросов. Первое событие после ответа 503 получило 201. Его повтор не создал второе действие, а другое событие осталось в очереди неуспешных.</p><a href="../../cases/11-cloud/assets/run.json" class="textlink" download>Журнал запросов · JSON <svg class="icon i-save" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg></a></section>
+      <section class="attempt"><h2>Что попробовать</h2><ul><li>Сравните «Временный сбой» с «Повтором ключа» для одного события.</li><li>Откройте «Лимит исчерпан» и проверьте время всех трёх попыток.</li></ul>
+        <a class="pill dark" href="../../cases/11-cloud/index.html#work">Посмотреть сценарии <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></section>
+    </div>
+    <section class="pair limits">
+      <div><h2>Технологии</h2><p>Python · SQLite · HTTP · JSON</p></div>
+      <div><h2>Границы проекта</h2><p>На странице воспроизводится сохранённый журнал локального стенда. Python-сервис, SQLite и HTTP-получатель запускаются отдельно. Облачного развёртывания нет.</p></div>
+    </section>
+  </article>
+  <aside class="similar">
+    <h2>Близкие задачи</h2>
+    <div><a href="../04-rental/index.html"><span class="kind">Разработка веб-приложений</span><b>Кабинет проката техники</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="../13-telegram/index.html"><span class="kind">Разработка ботов Telegram</span><b>Запись на диагностику</b><svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+  </aside>
+  <div class="invitation"><h2>Есть похожая задача?</h2>
+    <a class="pill hot" href="../../index.html?case=11#brief">Обсудить задачу <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </div>
+</main>
+<footer class="wrap foot"><a class="brand" href="../../index.html#top" aria-label="Никита Рябов, в начало"><svg class="sign" width="44" height="34" viewBox="0 0 36 26" aria-hidden="true"><path fill="currentColor" d="M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7z"/><path fill="#ff5825" d="M27.6 22 35.2 0h-9l-3.1 9z"/></svg>Никита Рябов</a><a href="../../index.html#catalog">Все работы</a><a href="#top">Наверх <svg class="icon i-up" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V3m-8 8 8-8 8 8"/></svg></a></footer>
+</body>
+</html>

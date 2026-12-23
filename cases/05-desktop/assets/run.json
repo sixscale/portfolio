@@ -1,0 +1,23 @@
+{
+  "inspected": 7,
+  "groups": [
+    {
+      "sha256": "347253bbaeea243272e6499d8bc64c8d368a19653581ab564334e422f7c1ed03",
+      "bytes": 2179,
+      "files": [
+        "backup/dawn.png",
+        "camera/dawn.png"
+      ]
+    },
+    {
+      "sha256": "1b26ef83927a830c35795d777f5021bb8457d74a9c512ca0dbd6069fd993adec",
+      "bytes": 2094,
+      "files": [
+        "backup/ridge-copy.png",
+        "camera/ridge.png",
+        "work/hills.png"
+      ]
+    }
+  ],
+  "warnings": []
+}

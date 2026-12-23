@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Страница не найдена · Никита Рябов</title>
+<meta name="description" content="По этому адресу нет страницы. Вернитесь в каталог проектов Никиты Рябова.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 26'%3E%3Cpath fill='%23ff5926' d='M0 26h9L18 0H9zm18 0h9L19 4l-4.4 12.7zM27.6 22 35.2 0h-9l-3.1 9z'/%3E%3C/svg%3E">
+<style>
+body{margin:0;color:#18191b;background:#f7f7f5;font:18px/1.5 Arial,sans-serif}
+main{width:min(90%,1050px);margin:8vh auto}
+h1{font-size:clamp(39px,6.7vw,94px);line-height:1.04;letter-spacing:-.05em;margin:.32em 0}
+span{font-size:clamp(100px,18vw,225px);font-weight:bold;letter-spacing:-.09em;line-height:1}
+span:after{content:"";display:inline-block;width:.13em;height:.13em;background:#ff5926;margin-left:.11em}
+a{display:inline-block;margin-top:22px;background:#1a1b1b;color:white;padding:15px 26px;text-decoration:none;border-radius:32px}
+a:focus-visible{outline:3px solid #1359d4;outline-offset:5px}
+</style>
+</head>
+<body><main><p>Никита Рябов / Портфолио</p><span>404</span>
+<h1>Страница не найдена</h1><p>Проверьте адрес или найдите проект в каталоге.</p>
+<a href="./index.html#catalog" id="home">Все работы ↗</a>
+</main>
+<script>
+const parts = location.pathname.split('/').slice(1,-1).filter(Boolean);
+const known = parts.findIndex(segment => ['work','cases','assets'].includes(segment));
+const depth = known >= 0 ? known : (parts[0] === 'portfolio-site' || location.hostname.endsWith('.github.io') ? 1 : 0);
+document.getElementById('home').href = '../'.repeat(Math.max(0,parts.length-depth))+'./index.html#catalog';
+</script></body></html>
